@@ -1,0 +1,19 @@
+{
+  "name": "Quick Focus",
+  "description": "Auto focus on the first input on a page with a keyboard shortcut (Ctrl + Shift + '>').",
+  "version": "1.0",
+  "manifest_version": 3,
+  "icons": {
+    "16": "images/quickFocus-16.png",
+    "32": "images/quickFocus-32.png",
+    "48": "images/quickFocus-48.png",
+    "128": "images/quickFocus-128.png"
+  },
+  "content_scripts": [
+    {
+        "js": ["scripts/quickFocus.js"],
+        "matches": ["*://*/*"]
+
+    }
+  ]
+}
