@@ -1,11 +1,11 @@
 function quickFocus() {
     console.log("initializing quickFocus()");
 
-    document.addEventListener("keypress", (event) => {
+    document.addEventListener("keydown", (event) => {
         const keysPressed = {'ctrl': event.ctrlKey, 'shift': event.shiftKey, 'key': event.key};
         console.log('keys pressed', keysPressed);
 
-        if (event.ctrlKey && event.shiftKey && event.key == '>') {
+        if (event.ctrlKey && event.shiftKey && event.key === '>') {
             // Grab valid input HTML elements, in document order
             const focusables = document.querySelectorAll("input[type='text'], input[type='search'], textarea");
 
