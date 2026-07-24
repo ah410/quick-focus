@@ -14,7 +14,7 @@ function quickFocus() {
             // Return early if no elements detected
             if (focusables.length == 0) {
                 console.log('no focusable elements found on this page');
-                return null;
+                return;
             }
 
             // Focus the first element that actually accepts focus (skips hidden/disabled ones)
@@ -27,7 +27,7 @@ function quickFocus() {
         }
     });
 
-    return null;
+    return;
 }
 
 // Check if page is loaded, then call the quickFocus function
