@@ -1,6 +1,11 @@
 # QuickFocus
 This is an extension for your browser that allows you to highlight the first input of a webpage with a keyboard shortcut.
 
+# Usage
+```
+Ctrl + Shift + '>'
+```
+
 # Privacy Policy
 Quick Focus does not collect, store, transmit, or share any personal or usage data.
 
